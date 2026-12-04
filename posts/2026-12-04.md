@@ -6,8 +6,8 @@
 1位 CrowdStrike +29.8%
 2位 Palo Alto Networks +29.7%
 3位 Micron +26.6%
-4位 レーザーテック +24.3%
-5位 Arista Networks +22.7%
+4位 Arista Networks +22.7%
+5位 AMD +20.8%
 
 1ヶ月・3ヶ月ランキングはこちら（毎朝自動更新）
 → https://example.com/
@@ -29,8 +29,8 @@
 [0-3秒 フック]
 「この1週間で株価が伸びた会社TOP5、言えますか？」
 [3-22秒 本体：5位→1位の順に画面にデカ文字で]
-  5位 Arista Networks（🇺🇸）… +22.7%
-  4位 レーザーテック（🇯🇵）… +24.3%
+  5位 AMD（🇺🇸）… +20.8%
+  4位 Arista Networks（🇺🇸）… +22.7%
   3位 Micron（🇺🇸）… +26.6%
   2位 Palo Alto Networks（🇺🇸）… +29.7%
   1位 CrowdStrike（🇺🇸）… +29.8%
